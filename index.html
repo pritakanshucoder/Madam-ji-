@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Madam Ji ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <!-- Canvas Confetti Library -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+    <!-- Background Music (Placeholder for user to add their own source if they want, or just UI control) -->
+    <audio id="bgMusic" loop>
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="music-control" id="musicToggle">
+        <i class="fas fa-music"></i>
+    </div>
+
+    <div id="floating-elements-container"></div>
+
+    <header class="hero">
+        <h1 class="animate-pop">Dear Madam Ji ❤️</h1>
+        <div class="typewriter-container">
+            <p id="typewriter-text"></p>
+        </div>
+    </header>
+
+    <main>
+        <section class="shayari-section card">
+            <h2>✨ Romantic Shayari ✨</h2>
+            <p id="shayari-display">Click the button for a beautiful shayari...</p>
+            <button id="generate-shayari" class="btn-secondary">New Shayari 🌹</button>
+        </section>
+
+        <section class="love-meter-section card">
+            <h2>💖 Love Meter 💖</h2>
+            <div class="meter-container">
+                <div class="meter-bar" id="meter-bar"></div>
+            </div>
+            <p id="meter-result">Click to calculate our love!</p>
+            <button id="calculate-love" class="btn-secondary">Calculate 💓</button>
+        </section>
+
+        <section class="game-section card">
+            <h2>🎮 Catch My Heart 🎮</h2>
+            <p>Score: <span id="game-score">0</span></p>
+            <div id="game-area">
+                <div id="game-heart">❤️</div>
+            </div>
+            <p class="game-hint">Try to click the moving heart!</p>
+        </section>
+
+        <section class="proposal-section card" id="proposal">
+            <h2>Will you be mine forever? 💍</h2>
+            <div class="proposal-buttons">
+                <button id="yes-btn" class="btn-primary">YES ❤️</button>
+                <button id="maybe-btn" class="btn-primary">MAYBE 😊</button>
+            </div>
+            <div id="proposal-response" class="hidden"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Made With ❤️ For Madam Ji</p>
+    </footer>
+
+    <!-- Fireworks Overlay -->
+    <div id="fireworks-container"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
